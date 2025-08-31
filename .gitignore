@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Appium test artifacts
+*.mp4
+*.log
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+
+# Test reports
+*.xml
+*.html
+
+# Environment files
+.env
+
+# Misc
+*.swp
+*.bak
+
+.github/
+.pytest_cache/
